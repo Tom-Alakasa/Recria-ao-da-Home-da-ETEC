@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <img src="img/EtecLogo.png" alt="EtecLogo NÃO OFICIAL" />
+      <nav>
+        <a href="">Home</a>
+        <a href="">Calendário</a>
+        <a href="">Dúvidas Frequentes</a>
+        <a href="">Fale Conosco</a>
+      </nav>
+    </header>
+
+    <main style="display: flex">
+      <article id="Card-Esquerdo">
+        <section
+          style="
+            background-color: #093600;
+            margin-bottom: 5px;
+            color: #fff;
+            padding: 5px;
+            border-radius: 5px;
+          ">
+          <h3>Acesso Rápido</h3>
+        </section>
+
+        <section
+          style="background-color: white; padding: 10px; border-radius: 5px">
+          <div id="Car-Esq1">
+            <a href=""
+              ><img src="img/icons/perfil.svg" alt="" />Área do Candidato</a
+            ><a href=""
+              ><img src="img/icons/calendario.svg" alt="" />Calendário</a
+            ><a href=""
+              ><img src="img/icons/provas.svg" alt="" />Provas/Gabaritos</a
+            ><a href=""><img src="img/icons/curso.svg" alt="" />Cursos</a>
+            <a href=""
+              ><img src="img/icons/manual.svg" alt="" />Manual do Candidato</a
+            ><a href=""><img src="img/icons/question.svg" alt="" />FAQ</a>
+            <a href=""><img src="img/icons/demanda.svg" alt="" />Demanda</a>
+            <a href=""><img src="img/icons/falar.svg" alt="" />Fale Conosco</a>
+          </div>
+        </section>
+      </article>
+
+      <article id="Card-Direito">
+        <section>
+          <h3
+            style="
+              background-color: #a0ce97;
+              margin-bottom: 5px;
+              color: #fff;
+              padding: 5px;
+              border-radius: 5px;
+            ">
+            Datas/Calendários
+          </h3>
+
+          <div
+            style="background-color: white; padding: 10px; border-radius: 5px">
+            <p>
+              28/04/2026, a partir das 15h <br />
+              Divulgação do resultado da solicitação de redução
+            </p>
+
+            <p>
+              06/05/2026, a partir das 15h <br />
+              Resultado Recursos Redução
+            </p>
+
+            <p>
+              18/06/2026, a partir das 15h <br />
+              Divulgação dos locais de Exame (vestibulinho.etec.sp.gov.br)
+            </p>
+
+            <p style="color: gray">
+              25/06/2026, a partir das 15h <br />
+              Divulgação dos gabaritos oficiais
+            </p>
+
+            <a href="">Programação Completa</a>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <!-- Mecânica de libras -->
+
+    <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+      </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget("https://vlibras.gov.br/app");
+    </script>
+  </body>
+</html>

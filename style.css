@@ -1,0 +1,191 @@
+:root {
+  --cor-principal: #093600;
+  --cor-secundaria: #a0ce97;
+  --cor-terciaria: #649b59;
+
+  --border-right: #2b4068;
+
+  --Background: #feffef;
+  --Background2: #d7f0d2;
+
+  --Branco: #fff;
+  --Cinza: #bebebe;
+  --Cinza-Escuro: #4e4e4e;
+  --Cinza-Escuro-hover: #b8b8b8;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: var(--Background);
+}
+
+header {
+  background-color: var(--Branco);
+  display: flex;
+  flex-direction: row;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-bottom: 3px solid var(--cor-terciaria);
+}
+
+header img {
+  width: 100px;
+}
+
+nav {
+  margin-top: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--Cinza);
+  padding: 25px;
+  transition: all 0.2s ease;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  border-bottom: 10px solid var(--cor-secundaria);
+  color: var(--Cinza-Escuro);
+  background-color: var(--Cinza-Escuro-hover);
+}
+
+a,
+a::after {
+  text-decoration: none;
+}
+
+#Card-Esquerdo {
+  margin-left: 10px;
+  margin-bottom: 10px;
+  margin-top: 8px;
+  width: 600px;
+  padding: 10px;
+  background-color: var(--Background2);
+  border-radius: 10px;
+
+  transition: all 0.4s ease;
+}
+
+#Card-Esquerdo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 0px 10px black;
+}
+
+#Car-Esq1 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colunas */
+  grid-template-rows: repeat(2, auto); /* 2 linhas */
+  gap: 10px;
+}
+
+#Card-Esquerdo a {
+  border: 2px solid var(--Cinza);
+  border-radius: 10px;
+  padding: 5px;
+  text-decoration: none;
+
+  color: var(--Cinza-Escuro);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 100px;
+
+  transition: all 0.4s ease;
+}
+
+#Card-Esquerdo a img {
+  transition: filter 0.4s ease;
+}
+
+#Card-Esquerdo a:hover {
+  background-color: var(--cor-principal);
+  color: var(--Branco);
+}
+
+#Card-Esquerdo a:hover img {
+  filter: brightness(0) invert(1);
+}
+
+#Card-Direito {
+  background-color: var(--Background2);
+  margin-left: 10px;
+  padding: 5px;
+  width: 350px;
+  border-radius: 10px;
+  transition: all 0.4s ease;
+}
+
+#Card-Direito:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 0px 10px black;
+}
+
+#Card-Direito p {
+  margin-bottom: 10px;
+  border-left: 2px solid var(--border-right);
+}
+
+/* Celulares e tablets */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  header img {
+    width: 80px;
+  }
+
+  nav {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  nav a {
+    padding: 10px;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #Card-Esquerdo,
+  #Card-Direito {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  #Car-Esq1 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #Card-Esquerdo a {
+    min-height: 90px;
+    font-size: 14px;
+  }
+
+  #Card-Esquerdo a img {
+    width: 30px;
+  }
+
+  #Card-Direito p {
+    font-size: 14px;
+    padding-left: 8px;
+  }
+}
